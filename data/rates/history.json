@@ -115,5 +115,41 @@
   "new": 18.12,
   "by": "agent (auto)",
   "reason": "auto: -4.1% from checkprice.pk, pricedata.pk"
+ },
+ {
+  "at": "2026-10-12T07:30:29",
+  "city": "Islamabad",
+  "mat_id": "CON-001",
+  "old": 1433.5,
+  "new": 1383.5,
+  "by": "agent (auto)",
+  "reason": "auto: -3.5% from hamariweb.com, priceguide.pk, propertydealer.pk"
+ },
+ {
+  "at": "2026-10-12T07:31:30",
+  "city": "Rawalpindi",
+  "mat_id": "CON-001",
+  "old": 1436.0,
+  "new": 1384.75,
+  "by": "agent (auto)",
+  "reason": "auto: -3.6% from hamariweb.com, propertydealer.pk"
+ },
+ {
+  "at": "2026-10-12T07:33:00",
+  "city": "Lahore",
+  "mat_id": "CON-001",
+  "old": 1406.5,
+  "new": 1475.0,
+  "by": "agent (auto)",
+  "reason": "auto: +4.9% from hamariweb.com, priceguide.pk, propertydealer.pk"
+ },
+ {
+  "at": "2026-10-12T07:35:08",
+  "city": "Peshawar",
+  "mat_id": "CON-001",
+  "old": 1464.5,
+  "new": 1435.0,
+  "by": "agent (auto)",
+  "reason": "auto: -2.0% from hamariweb.com, propertydealer.pk"
  }
 ]

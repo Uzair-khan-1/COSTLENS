@@ -493,39 +493,6 @@
  },
  {
   "city": "Lahore",
-  "mat_id": "CON-001",
-  "name": "Cement (OPC, 50 kg bag)",
-  "old_rate": 1406.5,
-  "new_rate": 1532.5,
-  "low": 1515.0,
-  "high": 1550.0,
-  "unit": "bag",
-  "change_pct": 8.96,
-  "sources": [
-   {
-    "url": "https://icons.com.pk/cement-rate-today",
-    "domain": "icons.com.pk",
-    "quote": "Lahore | Rs. 1,400 – 1,550 |",
-    "price": 1550.0,
-    "raw": "1550 bag",
-    "trusted": false,
-    "city": "Lahore"
-   },
-   {
-    "url": "https://priceguide.pk/cement-price-in-pakistan/",
-    "domain": "priceguide.pk",
-    "quote": "Lahore | Rs 1,515 – 1,560 |",
-    "price": 1515.0,
-    "raw": "1515 bag",
-    "trusted": false,
-    "city": "Lahore"
-   }
-  ],
-  "reason": "+9.0% vs current",
-  "created": "2026-10-05"
- },
- {
-  "city": "Lahore",
   "mat_id": "MAS-001",
   "name": "Bricks, A class (awwal)",
   "old_rate": 16.97,
@@ -772,39 +739,6 @@
  },
  {
   "city": "Peshawar",
-  "mat_id": "CON-001",
-  "name": "Cement (OPC, 50 kg bag)",
-  "old_rate": 1464.5,
-  "new_rate": 1570.0,
-  "low": 1520.0,
-  "high": 1620.0,
-  "unit": "bag",
-  "change_pct": 7.2,
-  "sources": [
-   {
-    "url": "https://icons.com.pk/cement-rate-today",
-    "domain": "icons.com.pk",
-    "quote": "Peshawar | Rs. 1,350 – 1,520 |",
-    "price": 1520.0,
-    "raw": "1520 bag",
-    "trusted": false,
-    "city": "Peshawar"
-   },
-   {
-    "url": "https://checkprice.pk/today-cement-rate-in-pakistan/",
-    "domain": "checkprice.pk",
-    "quote": "Peshawar | Rs. 1,350 – 1,620 |",
-    "price": 1620.0,
-    "raw": "1620 bag",
-    "trusted": false,
-    "city": "Peshawar"
-   }
-  ],
-  "reason": "+7.2% vs current",
-  "created": "2026-10-05"
- },
- {
-  "city": "Peshawar",
   "mat_id": "RBR-002",
   "name": "Steel bars Grade 60 (#4, 12 mm)",
   "old_rate": 264.62,
@@ -858,30 +792,6 @@
    }
   ],
   "reason": "-39.4% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Quetta",
-  "mat_id": "CON-001",
-  "name": "Cement (OPC, 50 kg bag)",
-  "old_rate": 1566.0,
-  "new_rate": 1450.0,
-  "low": 1450.0,
-  "high": 1450.0,
-  "unit": "bag",
-  "change_pct": -7.41,
-  "sources": [
-   {
-    "url": "https://priceguide.pk/cement-price-in-pakistan/",
-    "domain": "priceguide.pk",
-    "quote": "Quetta | Rs 1,450 – 1,555 |",
-    "price": 1450.0,
-    "raw": "1450 bag",
-    "trusted": false,
-    "city": "Quetta"
-   }
-  ],
-  "reason": "-7.4% vs current - single untrusted source",
   "created": "2026-10-05"
  },
  {
@@ -982,5 +892,71 @@
   ],
   "reason": "-37.7% vs current - single untrusted source",
   "created": "2026-10-05"
+ },
+ {
+  "city": "Karachi",
+  "mat_id": "CON-001",
+  "name": "Cement (OPC, 50 kg bag)",
+  "old_rate": 1502.5,
+  "new_rate": 1425.0,
+  "low": 1425.0,
+  "high": 1557.5,
+  "unit": "bag",
+  "change_pct": -5.16,
+  "sources": [
+   {
+    "url": "https://priceguide.pk/cement-price-in-pakistan/",
+    "domain": "priceguide.pk",
+    "quote": "Karachi | Rs 1,505 – 1,610",
+    "price": 1557.5,
+    "raw": "1557.5 50kg bag",
+    "trusted": false,
+    "city": "Karachi"
+   },
+   {
+    "url": "https://propertydealer.pk/today-cement-rate-in-pakistan",
+    "domain": "propertydealer.pk",
+    "quote": "Karachi | Rs. 1,350 – 1,500",
+    "price": 1425.0,
+    "raw": "1425 bag",
+    "trusted": false,
+    "city": "Karachi"
+   },
+   {
+    "url": "https://hamariweb.com/finance/info/cement-rate-today-in-pakistan/",
+    "domain": "hamariweb.com",
+    "quote": "Karachi Market: Rs. 1,350 to Rs. 1,500 average per bori.",
+    "price": 1425.0,
+    "raw": "1425 bori",
+    "trusted": false,
+    "city": "Karachi"
+   }
+  ],
+  "reason": "-5.2% vs current",
+  "created": "2026-10-12"
+ },
+ {
+  "city": "Quetta",
+  "mat_id": "CON-001",
+  "name": "Cement (OPC, 50 kg bag)",
+  "old_rate": 1566.0,
+  "new_rate": 1502.5,
+  "low": 1502.5,
+  "high": 1502.5,
+  "unit": "bag",
+  "change_pct": -4.05,
+  "sources": [
+   {
+    "url": "https://priceguide.pk/cement-price-in-pakistan/",
+    "domain": "priceguide.pk",
+    "quote": "Quetta | Rs 1,450 – 1,555",
+    "price": 1502.5,
+    "raw": "1502.5 50kg bag",
+    "trusted": false,
+    "city": "Quetta"
+   }
+  ],
+  "reason": "-4.1% vs current - single untrusted source",
+  "created": "2026-10-12"
  }
 ]
