@@ -1,6 +1,6 @@
 {
  "format": "costlens-ratebook",
- "updated_at": "2026-10-12T07:36:23",
+ "updated_at": "2026-11-02T08:29:52",
  "base_date": "2026-09-01",
  "cities": {
   "Islamabad": {
@@ -9,28 +9,28 @@
     "low": 1383.5,
     "high": 1537.5,
     "unit": "bag",
-    "as_of": "2026-10-12",
-    "source": "priceguide.pk",
-    "url": "https://priceguide.pk/cement-price-in-pakistan/",
-    "quote": "The average cement price is Rs 1,515 – 1,560.",
-    "n_sources": 3,
+    "as_of": "2026-11-02",
+    "source": "icons.com.pk",
+    "url": "https://icons.com.pk/cement-rate-today",
+    "quote": "Islamabad | Rs. 1,367 – 1400",
+    "n_sources": 5,
     "trusted": false,
     "national": false,
-    "approved_by": "agent (auto)"
+    "approved_by": "agent (confirmed)"
    },
    "RBR-002": {
-    "rate": 262.0,
+    "rate": 253.0,
     "low": 247.0,
-    "high": 277.0,
+    "high": 259.0,
     "unit": "kg",
-    "as_of": "2026-10-05",
+    "as_of": "2026-11-02",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/steel-rate-today",
     "quote": "Islamabad | 247 | 247,000 |",
     "n_sources": 2,
     "trusted": false,
     "national": false,
-    "approved_by": "agent (confirmed)"
+    "approved_by": "agent (auto)"
    },
    "PNT-003": {
     "rate": 4000.0,
@@ -44,6 +44,20 @@
     "n_sources": 2,
     "trusted": false,
     "national": true,
+    "approved_by": "agent (auto)"
+   },
+   "MAS-001": {
+    "rate": 18.12,
+    "low": 18.0,
+    "high": 18.25,
+    "unit": "Nos",
+    "as_of": "2026-11-02",
+    "source": "checkprice.pk",
+    "url": "https://checkprice.pk/brick-price-in-pakistan-today/",
+    "quote": "Rs. 16.50 to Rs. 19.50 per piece",
+    "n_sources": 2,
+    "trusted": false,
+    "national": false,
     "approved_by": "agent (auto)"
    }
   },
@@ -63,14 +77,28 @@
     "approved_by": "agent (auto)"
    },
    "CON-001": {
-    "rate": 1384.75,
+    "rate": 1386.0,
     "low": 1383.5,
     "high": 1386.0,
     "unit": "bag",
-    "as_of": "2026-10-12",
-    "source": "propertydealer.pk",
-    "url": "https://propertydealer.pk/today-cement-rate-in-pakistan",
+    "as_of": "2026-11-02",
+    "source": "icons.com.pk",
+    "url": "https://icons.com.pk/cement-rate-today",
     "quote": "Rawalpindi | Rs. 1,372 – 1400",
+    "n_sources": 3,
+    "trusted": false,
+    "national": false,
+    "approved_by": "agent (confirmed)"
+   },
+   "RBR-002": {
+    "rate": 261.5,
+    "low": 259.0,
+    "high": 264.0,
+    "unit": "kg",
+    "as_of": "2026-11-02",
+    "source": "pricesin.pk",
+    "url": "https://pricesin.pk/saria-rate-today-in-pakistan/",
+    "quote": "Islamabad / Rawalpindi | Rs. 260 – 264 | Rs. 262 – 266",
     "n_sources": 2,
     "trusted": false,
     "national": false,
@@ -79,18 +107,18 @@
   },
   "Lahore": {
    "RBR-002": {
-    "rate": 252.5,
+    "rate": 251.5,
     "low": 221.0,
     "high": 277.0,
     "unit": "kg",
-    "as_of": "2026-10-05",
+    "as_of": "2026-11-02",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/steel-rate-today",
     "quote": "Lahore | 246 | 246,000 |",
     "n_sources": 4,
     "trusted": false,
     "national": false,
-    "approved_by": "agent (auto)"
+    "approved_by": "agent (confirmed)"
    },
    "CON-001": {
     "rate": 1475.0,
@@ -113,7 +141,7 @@
     "low": 1500.0,
     "high": 1505.0,
     "unit": "bag",
-    "as_of": "2026-10-05",
+    "as_of": "2026-11-02",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/cement-rate-today",
     "quote": "Karachi | Rs. 1,350 – 1,500 |",
@@ -165,6 +193,20 @@
     "trusted": false,
     "national": false,
     "approved_by": "agent (auto)"
+   },
+   "RBR-002": {
+    "rate": 253.25,
+    "low": 246.0,
+    "high": 260.5,
+    "unit": "kg",
+    "as_of": "2026-11-02",
+    "source": "icons.com.pk",
+    "url": "https://icons.com.pk/steel-rate-today",
+    "quote": "Peshawar | 246 | 246,000 |",
+    "n_sources": 2,
+    "trusted": false,
+    "national": false,
+    "approved_by": "agent (auto)"
    }
   },
   "Quetta": {
@@ -177,6 +219,20 @@
     "source": "pricedata.pk",
     "url": "https://www.pricedata.pk/construction/bricks-rate-in-pakistan",
     "quote": "Rs. 17,000 - 19,500 per 1000",
+    "n_sources": 2,
+    "trusted": false,
+    "national": false,
+    "approved_by": "agent (auto)"
+   },
+   "CON-001": {
+    "rate": 1556.5,
+    "low": 1450.0,
+    "high": 1663.0,
+    "unit": "bag",
+    "as_of": "2026-11-02",
+    "source": "priceguide.pk",
+    "url": "https://priceguide.pk/cement-price-in-pakistan/",
+    "quote": "Quetta | Rs 1,450 – 1,555 |",
     "n_sources": 2,
     "trusted": false,
     "national": false,

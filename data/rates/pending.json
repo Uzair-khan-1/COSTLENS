@@ -1,662 +1,5 @@
 [
  {
-  "city": "Islamabad",
-  "mat_id": "MAS-001",
-  "name": "Bricks, A class (awwal)",
-  "old_rate": 17.5,
-  "new_rate": 19.5,
-  "low": 19.5,
-  "high": 19.5,
-  "unit": "Nos",
-  "change_pct": 11.43,
-  "sources": [
-   {
-    "url": "https://www.brickpakistan.com/materials/islamabad",
-    "domain": "brickpakistan.com",
-    "quote": "StandardAwal (A-class)estimate | 17,000–22,000 | 2026-07-02 |",
-    "price": 19.5,
-    "raw": "19500 1000 bricks",
-    "trusted": false,
-    "city": "Islamabad"
-   }
-  ],
-  "reason": "+11.4% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Islamabad",
-  "mat_id": "CON-004",
-  "name": "Sand for concrete (Lawrencepur / Chenab)",
-  "old_rate": 135.0,
-  "new_rate": 86.25,
-  "low": 67.5,
-  "high": 105.0,
-  "unit": "cft",
-  "change_pct": -36.11,
-  "sources": [
-   {
-    "url": "https://checkprice.pk/sand-price-in-pakistan/",
-    "domain": "checkprice.pk",
-    "quote": "Rs. 5,500–8,000 / 100 CFT",
-    "price": 67.5,
-    "raw": "6750 100 CFT",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://www.margallacrush.com/2025/09/construction-material-rates-rawalpindi-islamabad-daily-update.html",
-    "domain": "margallacrush.com",
-    "quote": "Sand Lawrencepur (Regular) | 105 |",
-    "price": 105.0,
-    "raw": "105 cft",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "-36.1% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Islamabad",
-  "mat_id": "CON-006",
-  "name": "Crush / bajri 3/4 inch",
-  "old_rate": 190.0,
-  "new_rate": 137.5,
-  "low": 130.0,
-  "high": 141.5,
-  "unit": "cft",
-  "change_pct": -27.63,
-  "sources": [
-   {
-    "url": "https://checkprice.pk/crush-price-in-pakistan-bajri-rate-today/",
-    "domain": "checkprice.pk",
-    "quote": "Islamabad / Rawalpindi Taxila & Margalla Quarry Basin | Sargodha: Rs. 115 – 125 Margalla: Rs. 135 – 148",
-    "price": 141.5,
-    "raw": "141.5 cft",
-    "trusted": false,
-    "city": "Islamabad"
-   },
-   {
-    "url": "https://propertydealer.pk/today-bajri-rate-in-pakistan",
-    "domain": "propertydealer.pk",
-    "quote": "Islamabad / Rawalpindi | Rs. 130 – 145 | Rs. 105,000 – 120,000",
-    "price": 137.5,
-    "raw": "137.5 cft",
-    "trusted": false,
-    "city": "Islamabad"
-   },
-   {
-    "url": "https://www.margallacrush.com/2025/09/construction-material-rates-rawalpindi-islamabad-daily-update.html",
-    "domain": "margallacrush.com",
-    "quote": "Margalla Crush (12–20 mm) | 130",
-    "price": 130.0,
-    "raw": "130 cft",
-    "trusted": false,
-    "city": "Islamabad"
-   }
-  ],
-  "reason": "-27.6% vs current",
-  "created": "2026-10-05"
- },
- {
-  "city": "Islamabad",
-  "mat_id": "ELE-006",
-  "name": "Copper house wire 3/29 (90 m coil)",
-  "old_rate": 110.0,
-  "new_rate": 90.0,
-  "low": 90.0,
-  "high": 90.0,
-  "unit": "m",
-  "change_pct": -18.18,
-  "sources": [
-   {
-    "url": "https://www.anwarcables.pk/product/3-29-cable-wire/",
-    "domain": "anwarcables.pk",
-    "quote": "What is the price per meter and per foot for 3/29 Single Core House Wiring Copper Cable (90m Coil) in Pakistan?",
-    "price": 90.0,
-    "raw": "90 m",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://chachatrader.com/products/pakistan-cables-3-29-pure-copper-wire-90m",
-    "domain": "chachatrader.com",
-    "quote": "Pakistan Cables 3/.029 Pure Copper Wire – 90m Coil (Best Price Karachi Lahore)",
-    "price": 90.0,
-    "raw": "90 m",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://libra-cables.com/pakistan-cables-3-29-price-in-pakistan-90m-coil-guide/",
-    "domain": "libra-cables.com",
-    "quote": "Pakistan Cables 3/29 Price in Pakistan | 90m Coil Guide",
-    "price": 90.0,
-    "raw": "90 m",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "-18.2% vs current",
-  "created": "2026-10-05"
- },
- {
-  "city": "Islamabad",
-  "mat_id": "ELE-007",
-  "name": "Copper house wire 7/29 (90 m coil)",
-  "old_rate": 185.0,
-  "new_rate": 164.64,
-  "low": 139.0,
-  "high": 190.28,
-  "unit": "m",
-  "change_pct": -11.01,
-  "sources": [
-   {
-    "url": "https://www.anwarcables.pk/product/7-29-single-core-cable-wire/",
-    "domain": "anwarcables.pk",
-    "quote": "Rate per Meter: ₨ 139",
-    "price": 139.0,
-    "raw": "139 meter",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://chachatrader.com/products/pakistan-cables-7-29-pure-copper-wire-90m",
-    "domain": "chachatrader.com",
-    "quote": "Pakistan Cables 7/29 Wire 2.5mm – Heavy Duty House Wiring Best Price 90m Rs.15,450.00Rs.18,801.00",
-    "price": 190.28,
-    "raw": "17125.5 90 m coil",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "-11.0% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Islamabad",
-  "mat_id": "ELE-008",
-  "name": "Copper house wire 7/36 (90 m coil)",
-  "old_rate": 310.0,
-  "new_rate": 170.5,
-  "low": 170.5,
-  "high": 170.5,
-  "unit": "m",
-  "change_pct": -45.0,
-  "sources": [
-   {
-    "url": "https://eleco.pk/product/7-36-electric-wire/",
-    "domain": "eleco.pk",
-    "quote": "₨ 15,345",
-    "price": 170.5,
-    "raw": "15345 90 m coil",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "outlier",
-  "created": "2026-10-05"
- },
- {
-  "city": "Islamabad",
-  "mat_id": "PWS-001",
-  "name": "PPR pipe 20 mm PN20",
-  "old_rate": 70.0,
-  "new_rate": 59.51,
-  "low": 41.0,
-  "high": 78.02,
-  "unit": "rft",
-  "change_pct": -14.99,
-  "sources": [
-   {
-    "url": "https://icons.com.pk/pprc-pipe-price-today",
-    "domain": "icons.com.pk",
-    "quote": "20mm | 186 | 256 | 299",
-    "price": 78.02,
-    "raw": "256 meter",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://irfantraders.pk/product/steelex-ppr-pipe-pn-20-rates/",
-    "domain": "irfantraders.pk",
-    "quote": "Steelex upvc pipe 6″ SDR41",
-    "price": 41.0,
-    "raw": "41 rft",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "-15.0% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Islamabad",
-  "mat_id": "PDR-001",
-  "name": "uPVC pipe 4 inch",
-  "old_rate": 220.0,
-  "new_rate": 365.2,
-  "low": 333.0,
-  "high": 397.4,
-  "unit": "rft",
-  "change_pct": 66.0,
-  "sources": [
-   {
-    "url": "https://newtech-pipes.com/pvc-pipe-price-pakistan-per-foot-length/",
-    "domain": "newtech-pipes.com",
-    "quote": "Call Us Today +92 333 5665265 | sales@newtech-pipes.com",
-    "price": 333.0,
-    "raw": "333 rft",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://offerswala.pk/products/pak-arab-astm-upvc-pipe-4-sdr-64-white-water-supply-irrigation-agriculture",
-    "domain": "offerswala.pk",
-    "quote": "Price per 20 Foot Pipe: Rs. 3,974",
-    "price": 397.4,
-    "raw": "3974 length",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "outlier",
-  "created": "2026-10-05"
- },
- {
-  "city": "Islamabad",
-  "mat_id": "FLR-001",
-  "name": "Porcelain floor tiles 24x24",
-  "old_rate": 260.0,
-  "new_rate": 220.0,
-  "low": 220.0,
-  "high": 220.0,
-  "unit": "sft",
-  "change_pct": -15.38,
-  "sources": [
-   {
-    "url": "https://nasirtiles.com/product-category/floor-tiles/",
-    "domain": "nasirtiles.com",
-    "quote": "Floor tiles in Islamabad from Rs 90 to Rs 350 per sq ft (2026).",
-    "price": 220.0,
-    "raw": "220 sq ft",
-    "trusted": false,
-    "city": "Islamabad"
-   }
-  ],
-  "reason": "-15.4% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Islamabad",
-  "mat_id": "PNT-003",
-  "name": "Interior emulsion paint (gallon)",
-  "old_rate": 4000.0,
-  "new_rate": 4095.0,
-  "low": 4095.0,
-  "high": 4095.0,
-  "unit": "gal",
-  "change_pct": 2.37,
-  "sources": [
-   {
-    "url": "https://icons.com.pk/paint-prices-today",
-    "domain": "icons.com.pk",
-    "quote": "Islamabad / Rawalpindi | 850 – 1,400 | 1,200 – 1,800 | Premium buyers: Dulux and Berger dominate the market.",
-    "price": 4095.0,
-    "raw": "1125 litre",
-    "trusted": false,
-    "city": "Islamabad"
-   }
-  ],
-  "reason": "+2.4% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Islamabad",
-  "mat_id": "WPF-001",
-  "name": "Bitumen (roofing)",
-  "old_rate": 260.0,
-  "new_rate": 190.0,
-  "low": 180.0,
-  "high": 200.0,
-  "unit": "kg",
-  "change_pct": -26.92,
-  "sources": [
-   {
-    "url": "https://www.bitumenprices.com/bitumen-prices-today/",
-    "domain": "bitumenprices.com",
-    "quote": "What is the price of a 180 kg bitumen drum?",
-    "price": 180.0,
-    "raw": "180 kg",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://lakhwa.com/what-is-the-current-bitumen-price-in-pakistan-today/",
-    "domain": "lakhwa.com",
-    "quote": "The price of bitumen per kilogram in Pakistan typically ranges from PKR 180 to PKR 220, depending on the grade, quality, and supplier.",
-    "price": 200.0,
-    "raw": "200 kg",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "-26.9% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Rawalpindi",
-  "mat_id": "RBR-002",
-  "name": "Steel bars Grade 60 (#4, 12 mm)",
-  "old_rate": 259.38,
-  "new_rate": 275.0,
-  "low": 275.0,
-  "high": 275.0,
-  "unit": "kg",
-  "change_pct": 6.02,
-  "sources": [
-   {
-    "url": "https://kamransteel.com/steel-prices-in-pakistan/",
-    "domain": "kamransteel.com",
-    "quote": "Rawalpindi | Rs 275 | Rs",
-    "price": 275.0,
-    "raw": "275 kg",
-    "trusted": false,
-    "city": "Rawalpindi"
-   }
-  ],
-  "reason": "+6.0% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Rawalpindi",
-  "mat_id": "MAS-001",
-  "name": "Bricks, A class (awwal)",
-  "old_rate": 18.12,
-  "new_rate": 23.75,
-  "low": 19.5,
-  "high": 28.0,
-  "unit": "Nos",
-  "change_pct": 31.07,
-  "sources": [
-   {
-    "url": "https://www.margallacrush.com/2025/09/construction-material-rates-rawalpindi-islamabad-daily-update.html",
-    "domain": "margallacrush.com",
-    "quote": "Peshawari Bricks (A Grade) | 28 |",
-    "price": 28.0,
-    "raw": "28 brick",
-    "trusted": false,
-    "city": "Rawalpindi"
-   },
-   {
-    "url": "https://www.brickpakistan.com/materials/islamabad",
-    "domain": "brickpakistan.com",
-    "quote": "StandardAwal (A-class)estimate | 17,000–22,000 | 2026-07-02 |",
-    "price": 19.5,
-    "raw": "19500 1000 bricks",
-    "trusted": false,
-    "city": "Rawalpindi"
-   }
-  ],
-  "reason": "+31.1% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Rawalpindi",
-  "mat_id": "CON-004",
-  "name": "Sand for concrete (Lawrencepur / Chenab)",
-  "old_rate": 133.65,
-  "new_rate": 120.0,
-  "low": 120.0,
-  "high": 120.0,
-  "unit": "cft",
-  "change_pct": -10.21,
-  "sources": [
-   {
-    "url": "https://www.margallacrush.com/2025/09/construction-material-rates-rawalpindi-islamabad-daily-update.html",
-    "domain": "margallacrush.com",
-    "quote": "Sand Lawrencepur (Harrow) | 120 |",
-    "price": 120.0,
-    "raw": "120 cft",
-    "trusted": false,
-    "city": "Rawalpindi"
-   }
-  ],
-  "reason": "-10.2% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Rawalpindi",
-  "mat_id": "CON-006",
-  "name": "Crush / bajri 3/4 inch",
-  "old_rate": 188.1,
-  "new_rate": 123.75,
-  "low": 115.0,
-  "high": 132.5,
-  "unit": "cft",
-  "change_pct": -34.21,
-  "sources": [
-   {
-    "url": "https://checkprice.pk/crush-price-in-pakistan-bajri-rate-today/",
-    "domain": "checkprice.pk",
-    "quote": "Rs. 125 – 140\nPer CFT",
-    "price": 132.5,
-    "raw": "132.5 CFT",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://www.margallacrush.com/2025/09/construction-material-rates-rawalpindi-islamabad-daily-update.html",
-    "domain": "margallacrush.com",
-    "quote": "Margalla Crush (25–38 mm) | 115 |",
-    "price": 115.0,
-    "raw": "115 cft",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "-34.2% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Rawalpindi",
-  "mat_id": "FLR-001",
-  "name": "Porcelain floor tiles 24x24",
-  "old_rate": 257.4,
-  "new_rate": 212.5,
-  "low": 210.0,
-  "high": 215.0,
-  "unit": "sft",
-  "change_pct": -17.44,
-  "sources": [
-   {
-    "url": "https://checkprice.pk/tiles-price-in-pakistan/",
-    "domain": "checkprice.pk",
-    "quote": "Ceramic Floor Tiles (16×16 in) | 8 Pcs = 14.2 Sq. Ft | Rs. 130 – 210 | Rs. 1,850 – 2,980 |",
-    "price": 210.0,
-    "raw": "210 sft",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://nasirtiles.com/tiles-price-in-pakistan/",
-    "domain": "nasirtiles.com",
-    "quote": "Porcelain floor tiles | 24×24 (60×60) | Rs 130 to Rs 300 |",
-    "price": 215.0,
-    "raw": "215 sq ft",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "-17.4% vs current",
-  "created": "2026-10-05"
- },
- {
-  "city": "Lahore",
-  "mat_id": "MAS-001",
-  "name": "Bricks, A class (awwal)",
-  "old_rate": 16.97,
-  "new_rate": 18.12,
-  "low": 18.0,
-  "high": 18.25,
-  "unit": "Nos",
-  "change_pct": 6.78,
-  "sources": [
-   {
-    "url": "https://www.pricedata.pk/construction/bricks-rate-in-pakistan",
-    "domain": "pricedata.pk",
-    "quote": "Rs. 17,000 - 19,500 per 1000",
-    "price": 18.25,
-    "raw": "18250 1000",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://checkprice.pk/brick-price-in-pakistan-today/",
-    "domain": "checkprice.pk",
-    "quote": "Rs. 16.50 to Rs. 19.50 per piece",
-    "price": 18.0,
-    "raw": "18 piece",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "+6.8% vs current",
-  "created": "2026-10-05"
- },
- {
-  "city": "Lahore",
-  "mat_id": "CON-004",
-  "name": "Sand for concrete (Lawrencepur / Chenab)",
-  "old_rate": 130.95,
-  "new_rate": 150.0,
-  "low": 150.0,
-  "high": 150.0,
-  "unit": "cft",
-  "change_pct": 14.55,
-  "sources": [
-   {
-    "url": "https://www.margallacrush.com/2025/09/sand-bajri-prices-in-pakistan-2026.html",
-    "domain": "margallacrush.com",
-    "quote": "Chenab sand in Lahore sells at PKR 150 per cft for Grade A quality, while Grade B sand averages PKR 130 per cft.",
-    "price": 150.0,
-    "raw": "150 cft",
-    "trusted": false,
-    "city": "Lahore"
-   }
-  ],
-  "reason": "+14.5% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Lahore",
-  "mat_id": "CON-006",
-  "name": "Crush / bajri 3/4 inch",
-  "old_rate": 184.3,
-  "new_rate": 116.25,
-  "low": 100.0,
-  "high": 132.5,
-  "unit": "cft",
-  "change_pct": -36.92,
-  "sources": [
-   {
-    "url": "https://checkprice.pk/crush-price-in-pakistan-bajri-rate-today/",
-    "domain": "checkprice.pk",
-    "quote": "Rs. 125 – 140\nPer CFT",
-    "price": 132.5,
-    "raw": "132.5 CFT",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://propertydealer.pk/today-bajri-rate-in-pakistan",
-    "domain": "propertydealer.pk",
-    "quote": "For 100 Square Feet (at 5-inch thickness): You will roughly need 40 to 45 CFT of Bajri.",
-    "price": 100.0,
-    "raw": "100 cft",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "-36.9% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Lahore",
-  "mat_id": "FLR-001",
-  "name": "Porcelain floor tiles 24x24",
-  "old_rate": 252.2,
-  "new_rate": 192.5,
-  "low": 175.0,
-  "high": 210.0,
-  "unit": "sft",
-  "change_pct": -23.67,
-  "sources": [
-   {
-    "url": "https://checkprice.pk/tiles-price-in-pakistan/",
-    "domain": "checkprice.pk",
-    "quote": "Ceramic Floor Tiles (16×16 in) | 8 Pcs = 14.2 Sq. Ft | Rs. 130 – 210 | Rs. 1,850 – 2,980 |",
-    "price": 210.0,
-    "raw": "210 sft",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://nasirtiles.com/master-tiles-24x24-price-in-pakistan/",
-    "domain": "nasirtiles.com",
-    "quote": "Rs 130–Rs 220 per square foot",
-    "price": 175.0,
-    "raw": "175 square foot",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "-23.7% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Karachi",
-  "mat_id": "RBR-002",
-  "name": "Steel bars Grade 60 (#4, 12 mm)",
-  "old_rate": 272.48,
-  "new_rate": 248.0,
-  "low": 221.0,
-  "high": 277.0,
-  "unit": "kg",
-  "change_pct": -8.98,
-  "sources": [
-   {
-    "url": "https://icons.com.pk/steel-rate-today",
-    "domain": "icons.com.pk",
-    "quote": "Karachi | 248 | 248,000 |",
-    "price": 248.0,
-    "raw": "248 kg",
-    "trusted": false,
-    "city": "Karachi"
-   },
-   {
-    "url": "https://pricesin.pk/saria-rate-today-in-pakistan/",
-    "domain": "pricesin.pk",
-    "quote": "Rs. 202 – Rs. 240 per kg",
-    "price": 221.0,
-    "raw": "221 kg",
-    "trusted": false,
-    "city": "Karachi"
-   },
-   {
-    "url": "https://kamransteel.com/steel-prices-in-pakistan/",
-    "domain": "kamransteel.com",
-    "quote": "کامران اسٹیل کا آج کا ریٹ گریڈ 60 سریا کے لیے 277 روپے فی کلو اور گریڈ 40 کے لیے 275 روپے فی کلو ہے۔ ایک ٹن گریڈ 60 سریا 277,000 روپے کا ہے۔ Is the steel rate different in Lahore, Karachi or Islamabad",
-    "price": 277.0,
-    "raw": "277 kg",
-    "trusted": false,
-    "city": "Karachi"
-   }
-  ],
-  "reason": "-9.0% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
   "city": "Karachi",
   "mat_id": "CON-004",
   "name": "Sand for concrete (Lawrencepur / Chenab)",
@@ -678,144 +21,6 @@
    }
   ],
   "reason": "outlier",
-  "created": "2026-10-05"
- },
- {
-  "city": "Karachi",
-  "mat_id": "CON-006",
-  "name": "Crush / bajri 3/4 inch",
-  "old_rate": 197.6,
-  "new_rate": 116.25,
-  "low": 100.0,
-  "high": 132.5,
-  "unit": "cft",
-  "change_pct": -41.17,
-  "sources": [
-   {
-    "url": "https://checkprice.pk/crush-price-in-pakistan-bajri-rate-today/",
-    "domain": "checkprice.pk",
-    "quote": "Rs. 125 – 140\nPer CFT",
-    "price": 132.5,
-    "raw": "132.5 CFT",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://propertydealer.pk/today-bajri-rate-in-pakistan",
-    "domain": "propertydealer.pk",
-    "quote": "For 100 Square Feet (at 5-inch thickness): You will roughly need 40 to 45 CFT of Bajri.",
-    "price": 100.0,
-    "raw": "100 cft",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "outlier",
-  "created": "2026-10-05"
- },
- {
-  "city": "Karachi",
-  "mat_id": "FLR-001",
-  "name": "Porcelain floor tiles 24x24",
-  "old_rate": 270.4,
-  "new_rate": 250.0,
-  "low": 250.0,
-  "high": 250.0,
-  "unit": "sft",
-  "change_pct": -7.54,
-  "sources": [
-   {
-    "url": "https://checkprice.pk/tiles-price-in-pakistan/",
-    "domain": "checkprice.pk",
-    "quote": "Shabbir Tiles (Stile) | Karachi (ISO Certified) | Rs. 140 – 250 | Rs. 310 – 550 |",
-    "price": 250.0,
-    "raw": "250 sft",
-    "trusted": false,
-    "city": "Karachi"
-   }
-  ],
-  "reason": "-7.5% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Peshawar",
-  "mat_id": "RBR-002",
-  "name": "Steel bars Grade 60 (#4, 12 mm)",
-  "old_rate": 264.62,
-  "new_rate": 246.0,
-  "low": 246.0,
-  "high": 246.0,
-  "unit": "kg",
-  "change_pct": -7.04,
-  "sources": [
-   {
-    "url": "https://icons.com.pk/steel-rate-today",
-    "domain": "icons.com.pk",
-    "quote": "Peshawar | 246 | 246,000 |",
-    "price": 246.0,
-    "raw": "246 kg",
-    "trusted": false,
-    "city": "Peshawar"
-   }
-  ],
-  "reason": "-7.0% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Peshawar",
-  "mat_id": "CON-006",
-  "name": "Crush / bajri 3/4 inch",
-  "old_rate": 191.9,
-  "new_rate": 116.25,
-  "low": 100.0,
-  "high": 132.5,
-  "unit": "cft",
-  "change_pct": -39.42,
-  "sources": [
-   {
-    "url": "https://checkprice.pk/crush-price-in-pakistan-bajri-rate-today/",
-    "domain": "checkprice.pk",
-    "quote": "Rs. 125 – 140\nPer CFT",
-    "price": 132.5,
-    "raw": "132.5 CFT",
-    "trusted": false,
-    "city": "Pakistan"
-   },
-   {
-    "url": "https://propertydealer.pk/today-bajri-rate-in-pakistan",
-    "domain": "propertydealer.pk",
-    "quote": "For 100 Square Feet (at 5-inch thickness): You will roughly need 40 to 45 CFT of Bajri.",
-    "price": 100.0,
-    "raw": "100 cft",
-    "trusted": false,
-    "city": "Pakistan"
-   }
-  ],
-  "reason": "-39.4% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Quetta",
-  "mat_id": "RBR-002",
-  "name": "Steel bars Grade 60 (#4, 12 mm)",
-  "old_rate": 282.96,
-  "new_rate": 247.0,
-  "low": 247.0,
-  "high": 247.0,
-  "unit": "kg",
-  "change_pct": -12.71,
-  "sources": [
-   {
-    "url": "https://icons.com.pk/steel-rate-today",
-    "domain": "icons.com.pk",
-    "quote": "Quetta | 247 | 247,000 |",
-    "price": 247.0,
-    "raw": "247 kg",
-    "trusted": false,
-    "city": "Quetta"
-   }
-  ],
-  "reason": "-12.7% vs current - single untrusted source",
   "created": "2026-10-05"
  },
  {
@@ -852,22 +57,958 @@
   "created": "2026-10-05"
  },
  {
+  "city": "Islamabad",
+  "mat_id": "CON-004",
+  "name": "Sand for concrete (Lawrencepur / Chenab)",
+  "old_rate": 135.0,
+  "new_rate": 83.75,
+  "low": 67.5,
+  "high": 100.0,
+  "unit": "cft",
+  "change_pct": -37.96,
+  "sources": [
+   {
+    "url": "https://checkprice.pk/sand-price-in-pakistan/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 5,500–8,000 / 100 CFT",
+    "price": 67.5,
+    "raw": "6750 100 CFT",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://gharhub.com/shop/sand-price-in-pakistan-today",
+    "domain": "gharhub.com",
+    "quote": "Premium Chenab Sand₨ 95 - 105 / cft",
+    "price": 100.0,
+    "raw": "100 cft",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-38.0% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Islamabad",
+  "mat_id": "CON-006",
+  "name": "Crush / bajri 3/4 inch",
+  "old_rate": 190.0,
+  "new_rate": 137.5,
+  "low": 130.0,
+  "high": 141.5,
+  "unit": "cft",
+  "change_pct": -27.63,
+  "sources": [
+   {
+    "url": "https://checkprice.pk/crush-price-in-pakistan-bajri-rate-today/",
+    "domain": "checkprice.pk",
+    "quote": "Margalla: Rs. 135 – 148",
+    "price": 141.5,
+    "raw": "141.5 cft",
+    "trusted": false,
+    "city": "Islamabad"
+   },
+   {
+    "url": "https://propertydealer.pk/today-bajri-rate-in-pakistan",
+    "domain": "propertydealer.pk",
+    "quote": "Islamabad / Rawalpindi | Rs. 130 – 145 | Rs. 105,000 – 120,000",
+    "price": 137.5,
+    "raw": "137.5 cft",
+    "trusted": false,
+    "city": "Islamabad"
+   },
+   {
+    "url": "https://www.margallacrush.com/2025/09/construction-material-rates-rawalpindi-islamabad-daily-update.html",
+    "domain": "margallacrush.com",
+    "quote": "Margalla Crush (12–20 mm) | 130 |",
+    "price": 130.0,
+    "raw": "130 cft",
+    "trusted": false,
+    "city": "Islamabad"
+   }
+  ],
+  "reason": "-27.6% vs current",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Islamabad",
+  "mat_id": "ELE-006",
+  "name": "Copper house wire 3/29 (90 m coil)",
+  "old_rate": 110.0,
+  "new_rate": 76.11,
+  "low": 62.22,
+  "high": 90.0,
+  "unit": "m",
+  "change_pct": -30.81,
+  "sources": [
+   {
+    "url": "https://www.anwarcables.pk/product/3-29-cable-wire/",
+    "domain": "anwarcables.pk",
+    "quote": "Factory Price Rs 5,600 / 90m roll",
+    "price": 62.22,
+    "raw": "5600 roll",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://chachatrader.com/products/pakistan-cables-3-29-pure-copper-wire-90m",
+    "domain": "chachatrader.com",
+    "quote": "Pakistan Cables 3/.029 Pure Copper Wire – 90m Coil (Best Price Karachi Lahore)",
+    "price": 90.0,
+    "raw": "90 m",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-30.8% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Islamabad",
+  "mat_id": "ELE-007",
+  "name": "Copper house wire 7/29 (90 m coil)",
+  "old_rate": 185.0,
+  "new_rate": 194.31,
+  "low": 190.28,
+  "high": 198.44,
+  "unit": "m",
+  "change_pct": 5.03,
+  "sources": [
+   {
+    "url": "https://sbestore.com/product/pakistan-cables-7-29-pure-copper-wire/",
+    "domain": "sbestore.com",
+    "quote": "Pakistan Cables 7/29 Pure Copper Wire ₨ 17,488",
+    "price": 194.31,
+    "raw": "17488 90 m coil",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://chachatrader.com/products/pakistan-cables-7-29-pure-copper-wire-90m",
+    "domain": "chachatrader.com",
+    "quote": "Pakistan Cables 7/29 Wire 2.5mm – Heavy Duty House Wiring Best Price 90m Rs.15,450.00Rs.18,801.00",
+    "price": 190.28,
+    "raw": "17125.5 90 m coil",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://royalelectric.pk/product/pakistan-cable-wire-7-29/",
+    "domain": "royalelectric.pk",
+    "quote": "PAKISTAN CABLE WIRE 7/29 ₨17,860",
+    "price": 198.44,
+    "raw": "17860 coil",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "+5.0% vs current",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Islamabad",
+  "mat_id": "ELE-008",
+  "name": "Copper house wire 7/36 (90 m coil)",
+  "old_rate": 310.0,
+  "new_rate": 210.0,
+  "low": 208.89,
+  "high": 211.11,
+  "unit": "m",
+  "change_pct": -32.26,
+  "sources": [
+   {
+    "url": "https://www.anwarcables.pk/product/7-36-single-core-house-wiring-copper-cable-price-in-pakistan",
+    "domain": "anwarcables.pk",
+    "quote": "Factory Price Rs 19,000 / 90m roll",
+    "price": 211.11,
+    "raw": "19000 roll",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://shop.mcipak.com/cables-wires/standard-cables/7-36-standard-wire/",
+    "domain": "shop.mcipak.com",
+    "quote": "7.36 STANDARD CABLE ₨ 18,800",
+    "price": 208.89,
+    "raw": "18800 90 m coil",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-32.3% vs current",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Islamabad",
+  "mat_id": "PWS-001",
+  "name": "PPR pipe 20 mm PN20",
+  "old_rate": 70.0,
+  "new_rate": 59.51,
+  "low": 41.0,
+  "high": 78.02,
+  "unit": "rft",
+  "change_pct": -14.99,
+  "sources": [
+   {
+    "url": "https://icons.com.pk/pprc-pipe-price-today",
+    "domain": "icons.com.pk",
+    "quote": "20mm | 186 | 256 | 299 |",
+    "price": 78.02,
+    "raw": "256 meter",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://irfantraders.pk/product/steelex-ppr-pipe-pn-20-rates/",
+    "domain": "irfantraders.pk",
+    "quote": "Steelex upvc pipe 5″ SDR41",
+    "price": 41.0,
+    "raw": "41 rft",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-15.0% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Islamabad",
+  "mat_id": "PDR-001",
+  "name": "uPVC pipe 4 inch",
+  "old_rate": 220.0,
+  "new_rate": 365.2,
+  "low": 333.0,
+  "high": 397.4,
+  "unit": "rft",
+  "change_pct": 66.0,
+  "sources": [
+   {
+    "url": "https://newtech-pipes.com/pvc-pipe-price-pakistan-per-foot-length/",
+    "domain": "newtech-pipes.com",
+    "quote": "Call Us Today +92 333 5665265 | sales@newtech-pipes.com",
+    "price": 333.0,
+    "raw": "333 rft",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://offerswala.pk/products/pak-arab-astm-upvc-pipe-4-sdr-64-white-water-supply-irrigation-agriculture",
+    "domain": "offerswala.pk",
+    "quote": "Price per 20 Foot Pipe: Rs. 3,974",
+    "price": 397.4,
+    "raw": "3974 length",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "outlier",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Islamabad",
+  "mat_id": "FLR-001",
+  "name": "Porcelain floor tiles 24x24",
+  "old_rate": 260.0,
+  "new_rate": 220.0,
+  "low": 220.0,
+  "high": 220.0,
+  "unit": "sft",
+  "change_pct": -15.38,
+  "sources": [
+   {
+    "url": "https://nasirtiles.com/product-category/floor-tiles/",
+    "domain": "nasirtiles.com",
+    "quote": "Floor tiles in Islamabad from Rs 90 to Rs 350 per sq ft (2026).",
+    "price": 220.0,
+    "raw": "220 sq ft",
+    "trusted": false,
+    "city": "Islamabad"
+   }
+  ],
+  "reason": "-15.4% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Islamabad",
+  "mat_id": "PNT-003",
+  "name": "Interior emulsion paint (gallon)",
+  "old_rate": 4000.0,
+  "new_rate": 4095.0,
+  "low": 4095.0,
+  "high": 4095.0,
+  "unit": "gal",
+  "change_pct": 2.37,
+  "sources": [
+   {
+    "url": "https://icons.com.pk/paint-prices-today",
+    "domain": "icons.com.pk",
+    "quote": "Islamabad / Rawalpindi | 850 – 1,400 | 1,200 – 1,800 | Premium buyers: Dulux and Berger dominate the market.",
+    "price": 4095.0,
+    "raw": "1125 litre",
+    "trusted": false,
+    "city": "Islamabad"
+   }
+  ],
+  "reason": "+2.4% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Islamabad",
+  "mat_id": "WPF-001",
+  "name": "Bitumen (roofing)",
+  "old_rate": 260.0,
+  "new_rate": 200.0,
+  "low": 200.0,
+  "high": 200.0,
+  "unit": "kg",
+  "change_pct": -23.08,
+  "sources": [
+   {
+    "url": "https://www.bitumenprices.com/bitumen-prices-from-pakistan/",
+    "domain": "bitumenprices.com",
+    "quote": "The price of bitumen per kilogram in Pakistan typically ranges from PKR 180 to PKR 220, depending on the grade, quality, and supplier.",
+    "price": 200.0,
+    "raw": "200 kg",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://lakhwa.com/what-is-the-current-bitumen-price-in-pakistan-today/",
+    "domain": "lakhwa.com",
+    "quote": "The price of bitumen per kilogram in Pakistan typically ranges from PKR 180 to PKR 220, depending on the grade, quality, and supplier.",
+    "price": 200.0,
+    "raw": "200 kg",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-23.1% vs current",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Rawalpindi",
+  "mat_id": "MAS-001",
+  "name": "Bricks, A class (awwal)",
+  "old_rate": 18.12,
+  "new_rate": 17.0,
+  "low": 16.0,
+  "high": 18.0,
+  "unit": "Nos",
+  "change_pct": -6.18,
+  "sources": [
+   {
+    "url": "https://www.pricedata.pk/construction/bricks-rate-in-pakistan",
+    "domain": "pricedata.pk",
+    "quote": "Awwal Brick (Machine‑Made) | 16 | 16,000 | 48,000",
+    "price": 16.0,
+    "raw": "16 brick",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://checkprice.pk/brick-price-in-pakistan-today/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 16.50 to Rs. 19.50 per piece",
+    "price": 18.0,
+    "raw": "18 piece",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-6.2% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Rawalpindi",
+  "mat_id": "CON-004",
+  "name": "Sand for concrete (Lawrencepur / Chenab)",
+  "old_rate": 133.65,
+  "new_rate": 81.25,
+  "low": 67.5,
+  "high": 95.0,
+  "unit": "cft",
+  "change_pct": -39.21,
+  "sources": [
+   {
+    "url": "https://checkprice.pk/sand-price-in-pakistan/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 5,500–8,000 / 100 CFT",
+    "price": 67.5,
+    "raw": "6750 100 CFT",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://gharhub.com/shop/sand-price-in-pakistan-today",
+    "domain": "gharhub.com",
+    "quote": "Premium Chenab Sand₨ 95 - 105 / cft0%",
+    "price": 95.0,
+    "raw": "95 cft",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-39.2% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Rawalpindi",
+  "mat_id": "CON-006",
+  "name": "Crush / bajri 3/4 inch",
+  "old_rate": 188.1,
+  "new_rate": 115.0,
+  "low": 100.0,
+  "high": 132.5,
+  "unit": "cft",
+  "change_pct": -38.86,
+  "sources": [
+   {
+    "url": "https://checkprice.pk/crush-price-in-pakistan-bajri-rate-today/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 125 – 140\nPer CFT",
+    "price": 132.5,
+    "raw": "132.5 CFT",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://propertydealer.pk/today-bajri-rate-in-pakistan",
+    "domain": "propertydealer.pk",
+    "quote": "For 100 Square Feet (at 5-inch thickness): You will roughly need 40 to 45 CFT of Bajri.",
+    "price": 100.0,
+    "raw": "100 cft",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://www.margallacrush.com/2025/09/construction-material-rates-rawalpindi-islamabad-daily-update.html",
+    "domain": "margallacrush.com",
+    "quote": "Margalla Crush (25–38 mm) | 115 |",
+    "price": 115.0,
+    "raw": "115 cft",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-38.9% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Rawalpindi",
+  "mat_id": "FLR-001",
+  "name": "Porcelain floor tiles 24x24",
+  "old_rate": 257.4,
+  "new_rate": 187.5,
+  "low": 175.0,
+  "high": 200.0,
+  "unit": "sft",
+  "change_pct": -27.16,
+  "sources": [
+   {
+    "url": "https://nasirtiles.com/master-tiles-24x24-price-in-pakistan/",
+    "domain": "nasirtiles.com",
+    "quote": "Rs 130–Rs 220 per square foot",
+    "price": 175.0,
+    "raw": "175 square foot",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://checkprice.pk/tiles-price-in-pakistan/",
+    "domain": "checkprice.pk",
+    "quote": "Porch / Car Parking | 16×16 Rough or Tuff Tile | 200 – 350 Sq. Ft | Rs. 25,000 – 45,000 |",
+    "price": 200.0,
+    "raw": "200 sft",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-27.2% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Lahore",
+  "mat_id": "CON-001",
+  "name": "Cement (OPC, 50 kg bag)",
+  "old_rate": 1475.0,
+  "new_rate": 1550.0,
+  "low": 1515.0,
+  "high": 1568.0,
+  "unit": "bag",
+  "change_pct": 5.08,
+  "sources": [
+   {
+    "url": "https://icons.com.pk/cement-rate-today",
+    "domain": "icons.com.pk",
+    "quote": "Lahore | Rs. 1,400 – 1,550 |",
+    "price": 1550.0,
+    "raw": "1550 bag",
+    "trusted": false,
+    "city": "Lahore"
+   },
+   {
+    "url": "https://priceguide.pk/cement-price-in-pakistan/",
+    "domain": "priceguide.pk",
+    "quote": "Lahore | Rs 1,515 – 1,560 |",
+    "price": 1515.0,
+    "raw": "1515 bag",
+    "trusted": false,
+    "city": "Lahore"
+   },
+   {
+    "url": "https://checkprice.pk/today-cement-rate-in-pakistan/",
+    "domain": "checkprice.pk",
+    "quote": "Lahore | Rs. 1,523 – 1,568 |",
+    "price": 1568.0,
+    "raw": "1568 bag",
+    "trusted": false,
+    "city": "Lahore"
+   }
+  ],
+  "reason": "+5.1% vs current",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Lahore",
+  "mat_id": "MAS-001",
+  "name": "Bricks, A class (awwal)",
+  "old_rate": 16.97,
+  "new_rate": 18.12,
+  "low": 18.0,
+  "high": 18.25,
+  "unit": "Nos",
+  "change_pct": 6.78,
+  "sources": [
+   {
+    "url": "https://www.pricedata.pk/construction/bricks-rate-in-pakistan",
+    "domain": "pricedata.pk",
+    "quote": "Rs. 17,000 - 19,500 per 1000",
+    "price": 18.25,
+    "raw": "18250 1000",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://checkprice.pk/brick-price-in-pakistan-today/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 16.50 to Rs. 19.50 per piece",
+    "price": 18.0,
+    "raw": "18 piece",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "+6.8% vs current",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Lahore",
+  "mat_id": "CON-004",
+  "name": "Sand for concrete (Lawrencepur / Chenab)",
+  "old_rate": 130.95,
+  "new_rate": 81.25,
+  "low": 67.5,
+  "high": 95.0,
+  "unit": "cft",
+  "change_pct": -37.95,
+  "sources": [
+   {
+    "url": "https://checkprice.pk/sand-price-in-pakistan/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 5,500–8,000 / 100 CFT",
+    "price": 67.5,
+    "raw": "6750 100 CFT",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://gharhub.com/shop/sand-price-in-pakistan-today",
+    "domain": "gharhub.com",
+    "quote": "Premium Chenab Sand₨ 95 - 105 / cft0%",
+    "price": 95.0,
+    "raw": "95 cft",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-38.0% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Lahore",
+  "mat_id": "CON-006",
+  "name": "Crush / bajri 3/4 inch",
+  "old_rate": 184.3,
+  "new_rate": 116.25,
+  "low": 100.0,
+  "high": 132.5,
+  "unit": "cft",
+  "change_pct": -36.92,
+  "sources": [
+   {
+    "url": "https://checkprice.pk/crush-price-in-pakistan-bajri-rate-today/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 125 – 140\nPer CFT",
+    "price": 132.5,
+    "raw": "132.5 CFT",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://propertydealer.pk/today-bajri-rate-in-pakistan",
+    "domain": "propertydealer.pk",
+    "quote": "For 100 Square Feet (at 5-inch thickness): You will roughly need 40 to 45 CFT of Bajri.",
+    "price": 100.0,
+    "raw": "100 cft",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-36.9% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Lahore",
+  "mat_id": "FLR-001",
+  "name": "Porcelain floor tiles 24x24",
+  "old_rate": 252.2,
+  "new_rate": 525.0,
+  "low": 525.0,
+  "high": 525.0,
+  "unit": "sft",
+  "change_pct": 108.17,
+  "sources": [
+   {
+    "url": "https://gloriousbuilders.com/the-cost-of-master-and-china-floor-tiles-in-pakistan/",
+    "domain": "gloriousbuilders.com",
+    "quote": "Rs 350 to 700 per sq ft",
+    "price": 525.0,
+    "raw": "525 sq ft",
+    "trusted": false,
+    "city": "Lahore"
+   }
+  ],
+  "reason": "outlier",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Karachi",
+  "mat_id": "RBR-002",
+  "name": "Steel bars Grade 60 (#4, 12 mm)",
+  "old_rate": 272.48,
+  "new_rate": 257.0,
+  "low": 248.0,
+  "high": 257.5,
+  "unit": "kg",
+  "change_pct": -5.68,
+  "sources": [
+   {
+    "url": "https://icons.com.pk/steel-rate-today",
+    "domain": "icons.com.pk",
+    "quote": "Karachi | 248 | 248,000 |",
+    "price": 248.0,
+    "raw": "248 kg",
+    "trusted": false,
+    "city": "Karachi"
+   },
+   {
+    "url": "https://checkprice.pk/today-steel-rate-in-pakistan/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 252 – 262 /kg",
+    "price": 257.0,
+    "raw": "257 kg",
+    "trusted": false,
+    "city": "Karachi"
+   },
+   {
+    "url": "https://woodenboxtrading.com/steel-price-in-pakistan-today-2026-saria-rate-per-kg-brand-guide/",
+    "domain": "woodenboxtrading.com",
+    "quote": "PKR 257–258 per kg",
+    "price": 257.5,
+    "raw": "257.5 kg",
+    "trusted": false,
+    "city": "Karachi"
+   }
+  ],
+  "reason": "-5.7% vs current",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Karachi",
+  "mat_id": "CON-006",
+  "name": "Crush / bajri 3/4 inch",
+  "old_rate": 197.6,
+  "new_rate": 116.25,
+  "low": 100.0,
+  "high": 132.5,
+  "unit": "cft",
+  "change_pct": -41.17,
+  "sources": [
+   {
+    "url": "https://propertydealer.pk/today-bajri-rate-in-pakistan",
+    "domain": "propertydealer.pk",
+    "quote": "For 100 Square Feet (at 5-inch thickness): You will roughly need 40 to 45 CFT of Bajri.",
+    "price": 100.0,
+    "raw": "100 cft",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://checkprice.pk/crush-price-in-pakistan-bajri-rate-today/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 125 – 140\nPer CFT",
+    "price": 132.5,
+    "raw": "132.5 CFT",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "outlier",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Karachi",
+  "mat_id": "FLR-001",
+  "name": "Porcelain floor tiles 24x24",
+  "old_rate": 270.4,
+  "new_rate": 235.0,
+  "low": 220.0,
+  "high": 250.0,
+  "unit": "sft",
+  "change_pct": -13.09,
+  "sources": [
+   {
+    "url": "https://checkprice.pk/tiles-price-in-pakistan/",
+    "domain": "checkprice.pk",
+    "quote": "Shabbir Tiles (Stile) | Karachi (ISO Certified) | Rs. 140 – 250 | Rs. 310 – 550 |",
+    "price": 250.0,
+    "raw": "250 sft",
+    "trusted": false,
+    "city": "Karachi"
+   },
+   {
+    "url": "https://nasirtiles.com/tiles-price-in-karachi/",
+    "domain": "nasirtiles.com",
+    "quote": "Rs 90 to Rs 350 per square foot",
+    "price": 220.0,
+    "raw": "220 square foot",
+    "trusted": false,
+    "city": "Karachi"
+   }
+  ],
+  "reason": "-13.1% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Peshawar",
+  "mat_id": "CON-001",
+  "name": "Cement (OPC, 50 kg bag)",
+  "old_rate": 1435.0,
+  "new_rate": 1520.0,
+  "low": 1520.0,
+  "high": 1520.0,
+  "unit": "bag",
+  "change_pct": 5.92,
+  "sources": [
+   {
+    "url": "https://icons.com.pk/cement-rate-today",
+    "domain": "icons.com.pk",
+    "quote": "Peshawar | Rs. 1,350 – 1,520 |",
+    "price": 1520.0,
+    "raw": "1520 bag",
+    "trusted": false,
+    "city": "Peshawar"
+   }
+  ],
+  "reason": "+5.9% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Peshawar",
+  "mat_id": "CON-006",
+  "name": "Crush / bajri 3/4 inch",
+  "old_rate": 191.9,
+  "new_rate": 132.5,
+  "low": 100.0,
+  "high": 180.5,
+  "unit": "cft",
+  "change_pct": -30.95,
+  "sources": [
+   {
+    "url": "https://checkprice.pk/crush-price-in-pakistan-bajri-rate-today/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 125 – 140\nPer CFT",
+    "price": 132.5,
+    "raw": "132.5 CFT",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://propertydealer.pk/today-bajri-rate-in-pakistan",
+    "domain": "propertydealer.pk",
+    "quote": "For 100 Square Feet (at 5-inch thickness): You will roughly need 40 to 45 CFT of Bajri.",
+    "price": 100.0,
+    "raw": "100 cft",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://gharhub.com/shop/crush-bajri-rate-in-pakistan-today",
+    "domain": "gharhub.com",
+    "quote": "PKR 178 – 183 / cft",
+    "price": 180.5,
+    "raw": "180.5 cft",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-31.0% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Peshawar",
+  "mat_id": "FLR-001",
+  "name": "Porcelain floor tiles 24x24",
+  "old_rate": 262.6,
+  "new_rate": 175.0,
+  "low": 122.0,
+  "high": 200.0,
+  "unit": "sft",
+  "change_pct": -33.36,
+  "sources": [
+   {
+    "url": "https://nasirtiles.com/master-tiles-24x24-price-in-pakistan/",
+    "domain": "nasirtiles.com",
+    "quote": "Rs 130–Rs 220 per square foot",
+    "price": 175.0,
+    "raw": "175 square foot",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://checkprice.pk/tiles-price-in-pakistan/",
+    "domain": "checkprice.pk",
+    "quote": "Porch / Car Parking | 16×16 Rough or Tuff Tile | 200 – 350 Sq. Ft | Rs. 25,000 – 45,000 |",
+    "price": 200.0,
+    "raw": "200 sft",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://propertydealer.pk/today-tile-rate-in-pakistan",
+    "domain": "propertydealer.pk",
+    "quote": "Wooden tiles — 122",
+    "price": 122.0,
+    "raw": "122 sft",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "-33.4% vs current - single untrusted source",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Quetta",
+  "mat_id": "RBR-002",
+  "name": "Steel bars Grade 60 (#4, 12 mm)",
+  "old_rate": 282.96,
+  "new_rate": 242.0,
+  "low": 202.0,
+  "high": 268.0,
+  "unit": "kg",
+  "change_pct": -14.48,
+  "sources": [
+   {
+    "url": "https://icons.com.pk/steel-rate-today",
+    "domain": "icons.com.pk",
+    "quote": "Quetta | 247 | 247,000 |",
+    "price": 247.0,
+    "raw": "247 kg",
+    "trusted": false,
+    "city": "Quetta"
+   },
+   {
+    "url": "https://checkprice.pk/today-steel-rate-in-pakistan/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 262 – 274 /kg",
+    "price": 268.0,
+    "raw": "268 kg",
+    "trusted": false,
+    "city": "Quetta"
+   },
+   {
+    "url": "https://pricechacha.com/sarya-rates-in-pakistan/",
+    "domain": "pricechacha.com",
+    "quote": "Quetta | 231 – 237 | 231,000 – 237,000 |",
+    "price": 237.0,
+    "raw": "237 kg",
+    "trusted": false,
+    "city": "Quetta"
+   },
+   {
+    "url": "https://pricedaikho.com/steel-rate-today/",
+    "domain": "pricedaikho.com",
+    "quote": "RS. 202,000 Per Metric Ton",
+    "price": 202.0,
+    "raw": "202000 Metric Ton",
+    "trusted": false,
+    "city": "Quetta"
+   }
+  ],
+  "reason": "-14.5% vs current",
+  "created": "2026-11-02"
+ },
+ {
+  "city": "Quetta",
+  "mat_id": "CON-006",
+  "name": "Crush / bajri 3/4 inch",
+  "old_rate": 205.2,
+  "new_rate": 116.25,
+  "low": 100.0,
+  "high": 132.5,
+  "unit": "cft",
+  "change_pct": -43.35,
+  "sources": [
+   {
+    "url": "https://checkprice.pk/crush-price-in-pakistan-bajri-rate-today/",
+    "domain": "checkprice.pk",
+    "quote": "Rs. 125 – 140\nPer CFT",
+    "price": 132.5,
+    "raw": "132.5 CFT",
+    "trusted": false,
+    "city": "Pakistan"
+   },
+   {
+    "url": "https://propertydealer.pk/today-bajri-rate-in-pakistan",
+    "domain": "propertydealer.pk",
+    "quote": "For 100 Square Feet (at 5-inch thickness): You will roughly need 40 to 45 CFT of Bajri.",
+    "price": 100.0,
+    "raw": "100 cft",
+    "trusted": false,
+    "city": "Pakistan"
+   }
+  ],
+  "reason": "outlier",
+  "created": "2026-11-02"
+ },
+ {
   "city": "Quetta",
   "mat_id": "FLR-001",
   "name": "Porcelain floor tiles 24x24",
   "old_rate": 280.8,
   "new_rate": 175.0,
   "low": 160.0,
-  "high": 210.0,
+  "high": 200.0,
   "unit": "sft",
   "change_pct": -37.68,
   "sources": [
    {
     "url": "https://checkprice.pk/tiles-price-in-pakistan/",
     "domain": "checkprice.pk",
-    "quote": "Ceramic Floor Tiles (16×16 in) | 8 Pcs = 14.2 Sq. Ft | Rs. 130 – 210 | Rs. 1,850 – 2,980 |",
-    "price": 210.0,
-    "raw": "210 sft",
+    "quote": "Porch / Car Parking | 16×16 Rough or Tuff Tile | 200 – 350 Sq. Ft | Rs. 25,000 – 45,000 |",
+    "price": 200.0,
+    "raw": "200 sft",
     "trusted": false,
     "city": "Pakistan"
    },
@@ -891,72 +1032,6 @@
    }
   ],
   "reason": "-37.7% vs current - single untrusted source",
-  "created": "2026-10-05"
- },
- {
-  "city": "Karachi",
-  "mat_id": "CON-001",
-  "name": "Cement (OPC, 50 kg bag)",
-  "old_rate": 1502.5,
-  "new_rate": 1425.0,
-  "low": 1425.0,
-  "high": 1557.5,
-  "unit": "bag",
-  "change_pct": -5.16,
-  "sources": [
-   {
-    "url": "https://priceguide.pk/cement-price-in-pakistan/",
-    "domain": "priceguide.pk",
-    "quote": "Karachi | Rs 1,505 – 1,610",
-    "price": 1557.5,
-    "raw": "1557.5 50kg bag",
-    "trusted": false,
-    "city": "Karachi"
-   },
-   {
-    "url": "https://propertydealer.pk/today-cement-rate-in-pakistan",
-    "domain": "propertydealer.pk",
-    "quote": "Karachi | Rs. 1,350 – 1,500",
-    "price": 1425.0,
-    "raw": "1425 bag",
-    "trusted": false,
-    "city": "Karachi"
-   },
-   {
-    "url": "https://hamariweb.com/finance/info/cement-rate-today-in-pakistan/",
-    "domain": "hamariweb.com",
-    "quote": "Karachi Market: Rs. 1,350 to Rs. 1,500 average per bori.",
-    "price": 1425.0,
-    "raw": "1425 bori",
-    "trusted": false,
-    "city": "Karachi"
-   }
-  ],
-  "reason": "-5.2% vs current",
-  "created": "2026-10-12"
- },
- {
-  "city": "Quetta",
-  "mat_id": "CON-001",
-  "name": "Cement (OPC, 50 kg bag)",
-  "old_rate": 1566.0,
-  "new_rate": 1502.5,
-  "low": 1502.5,
-  "high": 1502.5,
-  "unit": "bag",
-  "change_pct": -4.05,
-  "sources": [
-   {
-    "url": "https://priceguide.pk/cement-price-in-pakistan/",
-    "domain": "priceguide.pk",
-    "quote": "Quetta | Rs 1,450 – 1,555",
-    "price": 1502.5,
-    "raw": "1502.5 50kg bag",
-    "trusted": false,
-    "city": "Quetta"
-   }
-  ],
-  "reason": "-4.1% vs current - single untrusted source",
-  "created": "2026-10-12"
+  "created": "2026-11-02"
  }
 ]
