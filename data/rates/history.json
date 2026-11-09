@@ -232,5 +232,122 @@
   "new": 1556.5,
   "by": "agent (auto)",
   "reason": "auto: -0.6% from checkprice.pk, priceguide.pk"
+ },
+ {
+  "at": "2026-11-09T08:10:39",
+  "city": "Islamabad",
+  "mat_id": "CON-001",
+  "old": 1383.5,
+  "new": 1383.5,
+  "by": "agent (confirmed)",
+  "reason": "confirmed"
+ },
+ {
+  "at": "2026-11-09T08:13:54",
+  "city": "Islamabad",
+  "mat_id": "RBR-002",
+  "old": 253.0,
+  "new": 259.0,
+  "by": "agent (auto)",
+  "reason": "auto: +2.4% from checkprice.pk, icons.com.pk, pricesin.pk"
+ },
+ {
+  "at": "2026-11-09T08:18:55",
+  "city": "Islamabad",
+  "mat_id": "ELE-007",
+  "old": 185.0,
+  "new": 190.28,
+  "by": "agent (auto)",
+  "reason": "auto: +2.9% from chachatrader.com, libra-cables.com, royalelectric.pk"
+ },
+ {
+  "at": "2026-11-09T08:22:43",
+  "city": "Islamabad",
+  "mat_id": "PNT-003",
+  "old": 4000.0,
+  "new": 3822.0,
+  "by": "agent (auto)",
+  "reason": "auto: -4.4% from icons.com.pk, khokhartraders.com, woodenboxtrading.com"
+ },
+ {
+  "at": "2026-11-09T08:23:39",
+  "city": "Rawalpindi",
+  "mat_id": "CON-001",
+  "old": 1386.0,
+  "new": 1386.0,
+  "by": "agent (confirmed)",
+  "reason": "confirmed"
+ },
+ {
+  "at": "2026-11-09T08:24:28",
+  "city": "Rawalpindi",
+  "mat_id": "RBR-002",
+  "old": 261.5,
+  "new": 262.0,
+  "by": "agent (confirmed)",
+  "reason": "confirmed"
+ },
+ {
+  "at": "2026-11-09T08:32:52",
+  "city": "Lahore",
+  "mat_id": "CON-001",
+  "old": 1475.0,
+  "new": 1475.0,
+  "by": "agent (confirmed)",
+  "reason": "confirmed"
+ },
+ {
+  "at": "2026-11-09T08:41:36",
+  "city": "Lahore",
+  "mat_id": "RBR-002",
+  "old": 251.5,
+  "new": 246.0,
+  "by": "agent (auto)",
+  "reason": "auto: -2.2% from checkprice.pk, icons.com.pk, pricesin.pk"
+ },
+ {
+  "at": "2026-11-09T08:48:20",
+  "city": "Karachi",
+  "mat_id": "CON-001",
+  "old": 1502.5,
+  "new": 1564.0,
+  "by": "agent (auto)",
+  "reason": "auto: +4.1% from checkprice.pk, icons.com.pk"
+ },
+ {
+  "at": "2026-11-09T08:48:34",
+  "city": "Karachi",
+  "mat_id": "MAS-001",
+  "old": 18.12,
+  "new": 18.12,
+  "by": "agent (confirmed)",
+  "reason": "confirmed"
+ },
+ {
+  "at": "2026-11-09T08:50:28",
+  "city": "Peshawar",
+  "mat_id": "RBR-002",
+  "old": 253.25,
+  "new": 253.25,
+  "by": "agent (confirmed)",
+  "reason": "confirmed"
+ },
+ {
+  "at": "2026-11-09T08:50:30",
+  "city": "Peshawar",
+  "mat_id": "MAS-001",
+  "old": 18.0,
+  "new": 18.12,
+  "by": "agent (auto)",
+  "reason": "auto: +0.7% from checkprice.pk, pricedata.pk"
+ },
+ {
+  "at": "2026-11-09T08:50:45",
+  "city": "Quetta",
+  "mat_id": "MAS-001",
+  "old": 18.12,
+  "new": 18.12,
+  "by": "agent (confirmed)",
+  "reason": "confirmed"
  }
 ]
