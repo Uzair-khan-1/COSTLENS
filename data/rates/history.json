@@ -421,5 +421,59 @@
   "new": 1565.0,
   "by": "agent (auto)",
   "reason": "auto: +0.5% from hamariweb.com, icons.com.pk, propertydealer.pk"
+ },
+ {
+  "at": "2026-11-30T10:01:11",
+  "city": "Islamabad",
+  "mat_id": "CON-001",
+  "old": 1383.5,
+  "new": 1383.5,
+  "by": "agent (confirmed)",
+  "reason": "confirmed"
+ },
+ {
+  "at": "2026-11-30T10:15:20",
+  "city": "Rawalpindi",
+  "mat_id": "CON-001",
+  "old": 1386.0,
+  "new": 1386.0,
+  "by": "agent (confirmed)",
+  "reason": "confirmed"
+ },
+ {
+  "at": "2026-11-30T10:22:19",
+  "city": "Lahore",
+  "mat_id": "CON-001",
+  "old": 1475.0,
+  "new": 1475.0,
+  "by": "agent (confirmed)",
+  "reason": "confirmed"
+ },
+ {
+  "at": "2026-11-30T10:32:17",
+  "city": "Karachi",
+  "mat_id": "CON-001",
+  "old": 1564.0,
+  "new": 1495.5,
+  "by": "agent (auto)",
+  "reason": "auto: -4.4% from constructioncostpk.com, icons.com.pk"
+ },
+ {
+  "at": "2026-11-30T10:32:32",
+  "city": "Karachi",
+  "mat_id": "MAS-001",
+  "old": 18.12,
+  "new": 17.5,
+  "by": "agent (auto)",
+  "reason": "auto: -3.4% from checkprice.pk, woodenboxtrading.com"
+ },
+ {
+  "at": "2026-11-30T10:33:03",
+  "city": "Peshawar",
+  "mat_id": "MAS-001",
+  "old": 18.12,
+  "new": 17.5,
+  "by": "agent (auto)",
+  "reason": "auto: -3.4% from checkprice.pk, woodenboxtrading.com"
  }
 ]

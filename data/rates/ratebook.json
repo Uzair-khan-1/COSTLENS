@@ -1,6 +1,6 @@
 {
  "format": "costlens-ratebook",
- "updated_at": "2026-11-23T09:54:07",
+ "updated_at": "2026-11-30T10:34:27",
  "base_date": "2026-09-01",
  "cities": {
   "Islamabad": {
@@ -9,7 +9,7 @@
     "low": 1383.5,
     "high": 1383.5,
     "unit": "bag",
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-30",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/cement-rate-today",
     "quote": "Islamabad | Rs. 1,367 – 1400",
@@ -95,7 +95,7 @@
     "low": 1383.5,
     "high": 1386.0,
     "unit": "bag",
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-30",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/cement-rate-today",
     "quote": "Rawalpindi | Rs. 1,372 – 1400",
@@ -139,11 +139,11 @@
     "low": 1475.0,
     "high": 1613.0,
     "unit": "bag",
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-30",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/cement-rate-today",
-    "quote": "Lahore | Rs. 1,400 – 1,550 |",
-    "n_sources": 4,
+    "quote": "Lahore | Rs. 1,400 – 1,550",
+    "n_sources": 5,
     "trusted": false,
     "national": false,
     "approved_by": "agent (confirmed)"
@@ -151,48 +151,48 @@
   },
   "Karachi": {
    "CON-001": {
-    "rate": 1564.0,
-    "low": 1500.0,
-    "high": 1628.0,
+    "rate": 1495.5,
+    "low": 1491.0,
+    "high": 1500.0,
     "unit": "bag",
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-30",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/cement-rate-today",
     "quote": "Karachi | Rs. 1,350 – 1,500 |",
     "n_sources": 2,
     "trusted": false,
     "national": false,
-    "approved_by": "agent (confirmed)"
+    "approved_by": "agent (auto)"
    },
    "MAS-001": {
-    "rate": 18.12,
-    "low": 18.0,
-    "high": 18.25,
+    "rate": 17.5,
+    "low": 17.0,
+    "high": 18.0,
     "unit": "Nos",
-    "as_of": "2026-11-09",
+    "as_of": "2026-11-30",
     "source": "checkprice.pk",
     "url": "https://checkprice.pk/brick-price-in-pakistan-today/",
     "quote": "Rs. 16.50 to Rs. 19.50 per piece",
     "n_sources": 2,
     "trusted": false,
     "national": false,
-    "approved_by": "agent (confirmed)"
+    "approved_by": "agent (auto)"
    }
   },
   "Peshawar": {
    "MAS-001": {
-    "rate": 18.12,
-    "low": 18.0,
-    "high": 18.25,
+    "rate": 17.5,
+    "low": 17.0,
+    "high": 18.0,
     "unit": "Nos",
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-30",
     "source": "checkprice.pk",
     "url": "https://checkprice.pk/brick-price-in-pakistan-today/",
     "quote": "Rs. 16.50 to Rs. 19.50 per piece",
     "n_sources": 2,
     "trusted": false,
     "national": false,
-    "approved_by": "agent (confirmed)"
+    "approved_by": "agent (auto)"
    },
    "CON-001": {
     "rate": 1435.0,
