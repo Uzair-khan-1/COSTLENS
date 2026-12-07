@@ -1,19 +1,19 @@
 {
  "format": "costlens-ratebook",
- "updated_at": "2026-11-30T10:34:27",
+ "updated_at": "2026-12-07T10:40:55",
  "base_date": "2026-09-01",
  "cities": {
   "Islamabad": {
    "CON-001": {
     "rate": 1383.5,
     "low": 1383.5,
-    "high": 1383.5,
+    "high": 1504.0,
     "unit": "bag",
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-07",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/cement-rate-today",
     "quote": "Islamabad | Rs. 1,367 – 1400",
-    "n_sources": 3,
+    "n_sources": 4,
     "trusted": false,
     "national": false,
     "approved_by": "agent (confirmed)"
@@ -95,10 +95,10 @@
     "low": 1383.5,
     "high": 1386.0,
     "unit": "bag",
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-07",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/cement-rate-today",
-    "quote": "Rawalpindi | Rs. 1,372 – 1400",
+    "quote": "Rawalpindi | Rs. 1,372 – 1400 |",
     "n_sources": 3,
     "trusted": false,
     "national": false,
@@ -121,29 +121,29 @@
   },
   "Lahore": {
    "RBR-002": {
-    "rate": 257.0,
-    "low": 246.0,
-    "high": 265.0,
+    "rate": 258.0,
+    "low": 257.0,
+    "high": 259.0,
     "unit": "kg",
-    "as_of": "2026-11-23",
-    "source": "icons.com.pk",
-    "url": "https://icons.com.pk/steel-rate-today",
-    "quote": "Lahore | 246 | 246,000 |",
-    "n_sources": 3,
+    "as_of": "2026-12-07",
+    "source": "checkprice.pk",
+    "url": "https://checkprice.pk/today-steel-rate-in-pakistan/",
+    "quote": "Lahore (لاہور) Badami Bagh & Misri Shah Iron Market | Rs. 252 – 262 /kg",
+    "n_sources": 2,
     "trusted": false,
     "national": false,
-    "approved_by": "agent (auto)"
+    "approved_by": "agent (confirmed)"
    },
    "CON-001": {
     "rate": 1475.0,
     "low": 1475.0,
-    "high": 1613.0,
+    "high": 1475.0,
     "unit": "bag",
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-07",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/cement-rate-today",
     "quote": "Lahore | Rs. 1,400 – 1,550",
-    "n_sources": 5,
+    "n_sources": 3,
     "trusted": false,
     "national": false,
     "approved_by": "agent (confirmed)"
@@ -151,18 +151,18 @@
   },
   "Karachi": {
    "CON-001": {
-    "rate": 1495.5,
-    "low": 1491.0,
-    "high": 1500.0,
+    "rate": 1502.0,
+    "low": 1500.0,
+    "high": 1504.0,
     "unit": "bag",
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-07",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/cement-rate-today",
     "quote": "Karachi | Rs. 1,350 – 1,500 |",
     "n_sources": 2,
     "trusted": false,
     "national": false,
-    "approved_by": "agent (auto)"
+    "approved_by": "agent (confirmed)"
    },
    "MAS-001": {
     "rate": 17.5,
@@ -213,7 +213,7 @@
     "low": 246.0,
     "high": 260.5,
     "unit": "kg",
-    "as_of": "2026-11-09",
+    "as_of": "2026-12-07",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/steel-rate-today",
     "quote": "Peshawar | 246 | 246,000 |",
@@ -243,14 +243,14 @@
     "low": 1555.0,
     "high": 1565.0,
     "unit": "bag",
-    "as_of": "2026-11-23",
+    "as_of": "2026-12-07",
     "source": "icons.com.pk",
     "url": "https://icons.com.pk/cement-rate-today",
     "quote": "Pakcem (Bestway Pakcem) | 1,565 |",
     "n_sources": 3,
     "trusted": false,
     "national": false,
-    "approved_by": "agent (auto)"
+    "approved_by": "agent (confirmed)"
    }
   }
  }
